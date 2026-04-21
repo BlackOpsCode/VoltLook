@@ -1,0 +1,49 @@
+# =========================
+# ENV / SECRETS
+# =========================
+.env
+.env.*
+*.env
+
+# SSH keys (just in case)
+id_ed25519*
+*.pem
+*.key
+
+# =========================
+# PYTHON
+# =========================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+ENV/
+
+# =========================
+# LOGS (brain system)
+# =========================
+brain/logs/
+*.log
+
+# =========================
+# DATA (ENTSO-E XML CACHE)
+# =========================
+core/xml/
+*.xml
+
+# =========================
+# C++ BUILD OUTPUT
+# =========================
+core/voltlook_core
+core/*.out
+core/*.exe
+*.o
+
+# =========================
+# IDE / SYSTEM
+# =========================
+.vscode/
+.idea/
+.DS_Store

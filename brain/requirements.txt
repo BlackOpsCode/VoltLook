@@ -1,0 +1,15 @@
+# API & Networking
+requests==2.31.0
+httpx==0.27.0
+
+# Environment & Config
+python-dotenv==1.0.1
+
+# gRPC (Pentru legătura cu Next.js)
+grpcio==1.62.1
+grpcio-tools==1.62.1
+
+# Data Processing (Opțional, dar util pentru ML/Brain)
+numpy==1.26.4
+pandas==2.2.1
+
